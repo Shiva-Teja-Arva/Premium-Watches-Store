@@ -1,0 +1,224 @@
+{
+  "users": [
+    {
+      "id": 2,
+      "name": "Store Admin",
+      "email": "admin@chronovault.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "name": "Arva Shiva Teja",
+      "email": "shivatejaarva@gmail.com",
+      "password": "Shiva@2510",
+      "role": "customer",
+      "id": 3
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Aurelius Automatic",
+      "brand": "ChronoVault",
+      "category": "Luxury",
+      "price": 24999,
+      "oldPrice": 32999,
+      "stock": 12,
+      "tag": "BESTSELLER",
+      "description": "A refined premium timepiece with a stainless steel case.",
+      "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Automatic style",
+        "Case": "42 mm steel",
+        "Strap": "Steel",
+        "Water resistance": "5 ATM"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Noir Classic",
+      "brand": "Northline",
+      "category": "Men",
+      "price": 8999,
+      "oldPrice": 11999,
+      "stock": 24,
+      "tag": "NEW ARRIVAL",
+      "description": "Minimal design meets everyday versatility.",
+      "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Quartz",
+        "Case": "40 mm",
+        "Strap": "Leather",
+        "Water resistance": "3 ATM"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Rose Elite",
+      "brand": "Aurelia",
+      "category": "Women",
+      "price": 11499,
+      "oldPrice": 14999,
+      "stock": 18,
+      "tag": "TRENDING",
+      "description": "An elegant rose-tone timepiece.",
+      "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Quartz",
+        "Case": "36 mm",
+        "Strap": "Metal",
+        "Water resistance": "3 ATM"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Pulse Pro X",
+      "brand": "ChronoTech",
+      "category": "Smartwatches",
+      "price": 6999,
+      "oldPrice": 8999,
+      "stock": 31,
+      "tag": "SMART PICK",
+      "description": "A connected smartwatch for everyday activity.",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Display": "Touch display",
+        "Connectivity": "Bluetooth",
+        "Battery": "Up to 7 days",
+        "Water resistance": "IP68-style"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Heritage Steel",
+      "brand": "Northline",
+      "category": "Men",
+      "price": 15999,
+      "oldPrice": 19999,
+      "stock": 9,
+      "tag": "LIMITED",
+      "description": "A bold steel bracelet watch.",
+      "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Quartz",
+        "Case": "41 mm",
+        "Strap": "Steel",
+        "Water resistance": "5 ATM"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Celeste Mini",
+      "brand": "Aurelia",
+      "category": "Women",
+      "price": 7499,
+      "oldPrice": 9999,
+      "stock": 15,
+      "tag": "POPULAR",
+      "description": "A compact and graceful timepiece.",
+      "image": "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Quartz",
+        "Case": "30 mm",
+        "Strap": "Leather",
+        "Water resistance": "3 ATM"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Summit Sport",
+      "brand": "ChronoTech",
+      "category": "Smartwatches",
+      "price": 9499,
+      "oldPrice": 12499,
+      "stock": 20,
+      "tag": "SPORT",
+      "description": "A sporty connected watch.",
+      "image": "https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Display": "Touch display",
+        "Connectivity": "Bluetooth",
+        "Battery": "Up to 10 days",
+        "Water resistance": "5 ATM-style"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Midnight Chronograph",
+      "brand": "ChronoVault",
+      "category": "Luxury",
+      "price": 32999,
+      "oldPrice": 39999,
+      "stock": 1,
+      "tag": "PREMIUM",
+      "description": "A statement chronograph-inspired design.",
+      "image": "https://images.unsplash.com/photo-1539874754764-5a96559165b0?auto=format&fit=crop&w=900&q=85",
+      "specs": {
+        "Movement": "Quartz",
+        "Case": "44 mm",
+        "Strap": "Metal",
+        "Water resistance": "5 ATM"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Men"
+    },
+    {
+      "id": 2,
+      "name": "Women"
+    },
+    {
+      "id": 3,
+      "name": "Smartwatches"
+    },
+    {
+      "id": 4,
+      "name": "Luxury"
+    }
+  ],
+  "carts": [
+    {
+      "userId": 3,
+      "items": [],
+      "id": 1
+    }
+  ],
+  "wishlists": [
+    {
+      "userId": 3,
+      "productIds": [
+        7,
+        8
+      ],
+      "id": 1
+    }
+  ],
+  "orders": [
+    {
+      "customerId": 3,
+      "customerName": "Arva Shiva Teja",
+      "email": "shivatejaarva@gmail.com",
+      "phone": "7780300879",
+      "date": "2026-12-23T07:32:56.847Z",
+      "items": [
+        {
+          "productId": 8,
+          "name": "Midnight Chronograph",
+          "image": "https://images.unsplash.com/photo-1539874754764-5a96559165b0?auto=format&fit=crop&w=900&q=85",
+          "price": 32999,
+          "qty": 5
+        }
+      ],
+      "total": 164995,
+      "status": "Pending",
+      "address": "H.No : 3-11-609 , Sriven Homes, Flat No:T1",
+      "city": "Hyderabad",
+      "pincode": "500035",
+      "payment": "Cash on Delivery",
+      "id": 1
+    }
+  ]
+}
